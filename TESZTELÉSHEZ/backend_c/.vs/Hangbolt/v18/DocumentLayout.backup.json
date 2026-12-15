@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|c:\\users\\p\\desktop\\feladat\\tesztel\u00E9shez\\backend_c\\hangbolt.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|solutionrelative:hangbolt.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|c:\\users\\p\\desktop\\feladat\\tesztel\u00E9shez\\backend_c\\hangbolt.api\\services\\hangeszkozservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|solutionrelative:hangbolt.api\\services\\hangeszkozservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|c:\\users\\p\\desktop\\feladat\\tesztel\u00E9shez\\backend_c\\hangbolt.api\\services\\ihangeszkozservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|solutionrelative:hangbolt.api\\services\\ihangeszkozservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|c:\\users\\p\\desktop\\feladat\\tesztel\u00E9shez\\backend_c\\hangbolt.api\\hangbolt.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|solutionrelative:hangbolt.api\\hangbolt.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|c:\\users\\p\\desktop\\feladat\\tesztel\u00E9shez\\backend_c\\hangbolt.api\\controllers\\hangeszkozcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|solutionrelative:hangbolt.api\\controllers\\hangeszkozcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|c:\\users\\p\\desktop\\feladat\\tesztel\u00E9shez\\backend_c\\hangbolt.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0A332579-CC9A-46B3-948C-92E5EEDFEAA9}|Hangbolt.API\\Hangbolt.API.csproj|solutionrelative:hangbolt.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HangeszkozService.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Services\\HangeszkozService.cs",
+              "RelativeDocumentMoniker": "Hangbolt.API\\Services\\HangeszkozService.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Services\\HangeszkozService.cs",
+              "RelativeToolTip": "Hangbolt.API\\Services\\HangeszkozService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAtwDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T20:30:59.169Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IHangeszkozService.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Services\\IHangeszkozService.cs",
+              "RelativeDocumentMoniker": "Hangbolt.API\\Services\\IHangeszkozService.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Services\\IHangeszkozService.cs",
+              "RelativeToolTip": "Hangbolt.API\\Services\\IHangeszkozService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T20:30:26.17Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Program.cs",
+              "RelativeDocumentMoniker": "Hangbolt.API\\Program.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Program.cs*",
+              "RelativeToolTip": "Hangbolt.API\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T20:13:00.676Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hangbolt.API.http",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Hangbolt.API.http",
+              "RelativeDocumentMoniker": "Hangbolt.API\\Hangbolt.API.http",
+              "ToolTip": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Hangbolt.API.http",
+              "RelativeToolTip": "Hangbolt.API\\Hangbolt.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-15T20:43:53.543Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HangeszkozController.cs",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Controllers\\HangeszkozController.cs",
+              "RelativeDocumentMoniker": "Hangbolt.API\\Controllers\\HangeszkozController.cs",
+              "ToolTip": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\Controllers\\HangeszkozController.cs",
+              "RelativeToolTip": "Hangbolt.API\\Controllers\\HangeszkozController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T20:13:51.901Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Hangbolt.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\p\\Desktop\\feladat\\TESZTEL\u00C9SHEZ\\backend_c\\Hangbolt.API\\appsettings.json",
+              "RelativeToolTip": "Hangbolt.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T20:13:00.658Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
