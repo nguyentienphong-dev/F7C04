@@ -1,0 +1,10 @@
+.hos-hatter {
+    background-image: url("hatter/studio.avif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#lekerdezes{
+    background-color: rgb(203, 222, 235);
+}
